@@ -1,0 +1,25 @@
+.container{
+    border: 5px solid black;
+    border-radius: 5px;
+}
+.row{
+    border: 4px solid purple ;
+    border-radius: 4px;
+}
+.row{
+border: 3px solid green;
+border-radius: 3px;
+}
+.col-3{
+    background-color: blue;
+    border: 6px solid yellow;
+    border-radius: 6px;
+}
+.col{
+    background-color: blueviolet;
+    border: 7px solid brown;
+    border: 7px;
+}
+
+
+
